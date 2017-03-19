@@ -1,4 +1,5 @@
-Welcome to the markdown-preview-enhanced wiki!
+# Markdown Preview Enhanced 
+One of the 'BEST' markdown preview extensions for Atom editor!
 
-TODO:  
-* [ ] move README to wikipage
+![intro](https://cloud.githubusercontent.com/assets/1908863/22763072/32f09e80-ee28-11e6-9d42-c3953f5749a1.gif)  
+
