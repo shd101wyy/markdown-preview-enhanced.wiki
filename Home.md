@@ -5,9 +5,10 @@ One of the 'BEST' markdown preview extensions for Atom editor!
 
 ## Installation  
 ### Install from atom
-Open **atom** editor, open `Settings`, click `install`, then search `markdown-preview-enhanced`.  
+Open **atom** editor, open `Settings`, click `Install`, then search `markdown-preview-enhanced`.  
 After installation, you **must restart** atom to take effects.    
 
+![screen shot 2017-03-19 at 4 07 16 pm](https://cloud.githubusercontent.com/assets/1908863/24084798/260a9fee-0cbf-11e7-83e6-bf17fa9aca77.png)
 
 ### Install from terminal
 Open terminal, then run the following command:   
