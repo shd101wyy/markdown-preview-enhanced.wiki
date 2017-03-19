@@ -1,17 +1,16 @@
-## Installation  
-### Install from atom
+## Install from atom
 Open **atom** editor, open `Settings`, click `Install`, then search `markdown-preview-enhanced`.  
 After installation, you **must restart** atom to take effects.    
 
 ![screen shot 2017-03-19 at 4 07 16 pm](https://cloud.githubusercontent.com/assets/1908863/24084798/260a9fee-0cbf-11e7-83e6-bf17fa9aca77.png)
 
-### Install from terminal
+## Install from terminal
 Open terminal, then run the following command:   
 ```sh
 apm install markdown-preview-enhanced
 ```
 
-### Install from github  
+## Install from github  
 * **clone** this project.
 * `cd` to the downloaded **markdown-preview-enhanced** folder. Run `npm install` command. Then run `apm link` command.  
   
@@ -21,7 +20,7 @@ npm install
 apm link # local installation
 ```
 
-### For developer  
+## For developer  
 ```sh
 apm develop markdown-preview-enhanced
 ```    
