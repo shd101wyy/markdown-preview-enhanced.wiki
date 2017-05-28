@@ -1,5 +1,3 @@
-# Code Block
-
 ## Fenced code blocks
 You can create fenced code blocks by placing triple backticks <code>\`\`\`</code> before and after the code block.
 
