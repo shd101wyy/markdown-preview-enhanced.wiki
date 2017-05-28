@@ -8,6 +8,6 @@ One of the 'BEST' markdown preview extensions for Atom editor!
 
 ---
 
-* [Installation](https://github.com/shd101wyy/markdown-preview-enhanced/wiki/Installation)  
-* [Customize CSS](https://github.com/shd101wyy/markdown-preview-enhanced/wiki/Customize-CSS)  
-* [Code Block](Code-Block.md)
+* [[Installation]]
+* [[Customize-CSS]]
+* [[Code-Block]]
